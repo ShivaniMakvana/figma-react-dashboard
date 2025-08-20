@@ -4,7 +4,7 @@ A pixel-perfect, fully responsive analytics dashboard converted from Figma desig
 
 ## 🚀 Live Demo
 
-<!-- **Live Preview**: [https://dev](https://dev) -->
+**Live Preview**: [https://figma-react-dashboard-five.vercel.app/](https://figma-react-dashboard-five.vercel.app/)
 
 ## 📋 Assignment Overview
 
